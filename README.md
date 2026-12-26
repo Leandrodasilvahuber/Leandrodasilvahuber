@@ -48,6 +48,10 @@ Consulta ─▶ Receita ─▶ Compra ─▶ Pagamento ─▶ Nota fiscal ─▶
 
 ## 🎓 Treinamentos AWS
 
+[![Badge AWS Cloud Quest: Cloud Practitioner](https://images.credly.com/size/110x110/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob)](https://www.credly.com/badges/b841cccb-366c-43e6-8597-6a94516c191c/public_url)
+
+**AWS Cloud Quest: Cloud Practitioner** (badge de treinamento) · AWS Training & Certification · 12/2026 · **[Verificar no Credly](https://www.credly.com/badges/b841cccb-366c-43e6-8597-6a94516c191c/public_url)**
+
 **Serverless - Knowledge Badge Readiness Path (includes Labs)** · AWS Training & Certification · 12/2026
 
 Trilha de 8 treinamentos: Serverless Mindset, Lambda Foundations, Introduction to AWS Lambda (lab), Event-Driven Architectures, Scaling, API Gateway, Security and Observability e Deploying. **[Ver os certificados](https://www.leandrohuber.freeddns.org/#certificados)**
