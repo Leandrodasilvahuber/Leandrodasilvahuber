@@ -41,7 +41,7 @@ Consulta ─▶ Receita ─▶ Compra ─▶ Pagamento ─▶ Nota fiscal ─▶
 | [**Maya**](https://www.leandrohuber.freeddns.org/teacher) | Tutora de inglês com IA que corrige explicando em português | Go, React, Lambda, DynamoDB |
 | [**Sigana**](https://www.leandrohuber.freeddns.org/sigana/) | Tarô de Marselha com leitura por IA em voz alta | Python, JavaScript, Lambda, DynamoDB |
 | [**PobreFone**](https://www.pobrefone.xubi.org/) | O celular Android vira headset, webcam e alto-falante do PC | Python, WebRTC, React Native |
-| [**HUNAMP**](https://www.leandrohuber.freeddns.org/hunamp/) | Rádio-relógio retrô com [51 rádios ao vivo](https://www.radios.xubi.org/), para Linux, Windows e Android | Python, Tkinter, S3 |
+| [**HUNAMP**](https://www.leandrohuber.freeddns.org/hunamp/) | Rádio-relógio retrô com 51 rádios ao vivo, para Linux, Windows e Android | Python, Tkinter, S3 |
 | [**Player de Frequências**](https://www.leandrohuber.freeddns.org/frequencias/) | 124 faixas sintetizadas ao vivo, sem nenhum arquivo de áudio | Web Audio API |
 
 ---
